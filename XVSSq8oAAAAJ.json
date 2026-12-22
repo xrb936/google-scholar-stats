@@ -1,64 +1,813 @@
 {
+  "schema_version": 2,
   "scholar_id": "XVSSq8oAAAAJ",
+  "orcid": "0000-0001-7845-5265",
   "name": "Rongbing Xu",
   "affiliation": "Department of Systems Design Engineering, University of Waterloo",
-  "citedby": 63,
-  "hindex": 5,
+  "citedby": 105,
+  "hindex": 6,
   "i10index": 4,
   "cites_per_year": {
     "2023": 1,
     "2024": 6,
     "2025": 16,
-    "2026": 38
+    "2026": 77
   },
-  "publications": {
-    "XVSSq8oAAAAJ:WF5omc3nYNoC": {
-      "title": "Computational cognitive modeling of pilot performance in pre-flight and take-off procedures",
-      "num_citations": 19,
-      "pub_year": "2024"
+  "metrics_source": "google_scholar",
+  "openalex_metrics": {
+    "citedby": 95,
+    "hindex": 6,
+    "i10index": 3,
+    "works_count": 18,
+    "author_ids": [
+      "A5074394219",
+      "A5135080119",
+      "A5151977489"
+    ]
+  },
+  "sources_status": {
+    "openalex": "ok",
+    "orcid": "ok",
+    "google_scholar": "ok"
+  },
+  "papers": [
+    {
+      "id": "doi:10.3390/s26123627",
+      "scholar_pub_id": "XVSSq8oAAAAJ:LkGwnXOMwfcC",
+      "openalex_id": "W7163871575",
+      "doi": "10.3390/s26123627",
+      "title": "Consumer-Grade Wearable Sensors for Classifying Pilot Workload and Stress During Real Flight Training: A Leave-One-Subject-Out Validation Study",
+      "title_zh": "",
+      "authors": "Rongbing Xu*, Shi Cao, Michael Barnett-Cowan, Elizabeth Irving, Ewa Niechwiej-Szwedo, and Suzanne Kearns",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Sensors",
+      "venue_zh": "",
+      "venueShort": "Sensors",
+      "venueShort_zh": "",
+      "volume": "26(12)",
+      "pages": "3627",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": true,
+      "citations": 9,
+      "url": "https://doi.org/10.3390/s26123627",
+      "pdf": "https://www.mdpi.com/1424-8220/26/12/3627/pdf?version=1780738122",
+      "tags": [
+        "pilot workload",
+        "pilot stress",
+        "pilot training",
+        "electrodermal activity"
+      ],
+      "language": "en",
+      "sources": [
+        "crossref",
+        "google_scholar",
+        "openalex",
+        "orcid"
+      ]
     },
-    "XVSSq8oAAAAJ:YsMSGLbcyi4C": {
-      "title": "Construction of a novel dual S-scheme CdS@ Si-α-Fe2O3/ZnO heterojunction for visible-light-driven photo-Fenton degradation of ciprofloxacin",
-      "num_citations": 10,
-      "pub_year": "2025"
+    {
+      "id": "doi:10.1109/icassp55912.2026.11463821",
+      "scholar_pub_id": "XVSSq8oAAAAJ:ufrVoPGSRksC",
+      "openalex_id": "W7155037767",
+      "doi": "10.1109/icassp55912.2026.11463821",
+      "title": "Granger Causality Analysis of Pilots’ Physiological Data",
+      "title_zh": "",
+      "authors": "Daria Zahorska, Olha Shaposhnyk, Svetlana Yanushkevich, Rongbing Xu, and Shi Cao",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "venue_zh": "",
+      "venueShort": "ICASSP 2026",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "22222–22226",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 4,
+      "url": "https://doi.org/10.1109/icassp55912.2026.11463821",
+      "pdf": "",
+      "tags": [
+        "cognitive overload",
+        "granger causality",
+        "heart rate",
+        "heart rate variability"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex",
+        "crossref"
+      ]
     },
-    "XVSSq8oAAAAJ:W7OEmFMy1HYC": {
+    {
+      "id": "doi:10.1080/15481603.2026.2711464",
+      "scholar_pub_id": "XVSSq8oAAAAJ:0EnyYjriUFMC",
+      "openalex_id": "W7172133381",
+      "doi": "10.1080/15481603.2026.2711464",
+      "title": "Habitat-quality dynamics and reversal-risk diagnostics in Southwest China using a productivity–hydrology enhanced RSEI framework",
+      "title_zh": "",
+      "authors": "Yedong Chen, Yuhong Song, Rongbing Xu*, Sihao Gu, and Zixuan Li",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "GIScience & Remote Sensing",
+      "venue_zh": "",
+      "venueShort": "GISci. Remote Sens.",
+      "venueShort_zh": "",
+      "volume": "63(1)",
+      "pages": "2711464",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": true,
+      "citations": 3,
+      "url": "https://doi.org/10.1080/15481603.2026.2711464",
+      "pdf": "",
+      "tags": [
+        "habitat quality",
+        "remote sensing ecological index",
+        "mountain ecosystems",
+        "net primary productivity"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1007/s41748-026-01162-y",
+      "scholar_pub_id": "XVSSq8oAAAAJ:_FxGoFyzp5QC",
+      "openalex_id": "W7159984062",
+      "doi": "10.1007/s41748-026-01162-y",
+      "title": "MRSEI Tailored to Mining Disturbance Reveals Unstable Habitat-quality Recovery and Rebound Risk in a Coal-Mining Region (1992-2022)",
+      "title_zh": "",
+      "authors": "Yedong Chen, Jiang Chang, Rongbing Xu*, and Linjie Wang",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Earth Systems and Environment",
+      "venue_zh": "",
+      "venueShort": "Earth Syst. Environ.",
+      "venueShort_zh": "",
+      "volume": "10(8)",
+      "pages": "10837–10859",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": true,
+      "citations": 2,
+      "url": "https://doi.org/10.1007/s41748-026-01162-y",
+      "pdf": "",
+      "tags": [
+        "habitat quality",
+        "ecosystem recovery",
+        "ecological risk",
+        "resource-based regions"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1109/jsen.2026.3708589",
+      "scholar_pub_id": "XVSSq8oAAAAJ:UebtZRa9Y70C",
+      "openalex_id": "W7167734801",
+      "doi": "10.1109/jsen.2026.3708589",
+      "title": "Feasibility of Participant-Independent Classification of Pilot Stress and Workload During Real In-Aircraft Tasks Using Consumer-Grade Frontal EEG",
+      "title_zh": "",
+      "authors": "Rongbing Xu, Chenyang Zhang, Shi Cao, Michael Barnett-Cowan, Elizabeth Irving, Ewa Niechwiej-Szwedo, and Suzanne Kearns",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "IEEE Sensors Journal",
+      "venue_zh": "",
+      "venueShort": "IEEE Sens. J.",
+      "venueShort_zh": "",
+      "volume": "26(16)",
+      "pages": "24515–24522",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://doi.org/10.1109/jsen.2026.3708589",
+      "pdf": "",
+      "tags": [
+        "pilot stress",
+        "pilot workload",
+        "frontal eeg",
+        "consumer-grade eeg"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.3389/fnrgo.2026.1911259",
+      "scholar_pub_id": "XVSSq8oAAAAJ:5nxA0vEk-isC",
+      "openalex_id": "W7204864410",
+      "doi": "10.3389/fnrgo.2026.1911259",
+      "title": "From signal to construct evidence: multimodal consumer-wearable sensing in real general-aviation flight",
+      "title_zh": "",
+      "authors": "Rongbing Xu*, Shi Cao, Michael Barnett-Cowan, Gulnaz Bulbul, Suzanne Kearns, and Ewa Niechwiej-Szwedo",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Frontiers in Neuroergonomics",
+      "venue_zh": "",
+      "venueShort": "Front. Neuroergon.",
+      "venueShort_zh": "",
+      "volume": "7",
+      "pages": "1911259",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": true,
+      "citations": 1,
+      "url": "https://doi.org/10.3389/fnrgo.2026.1911259",
+      "pdf": "https://www.frontiersin.org/journals/neuroergonomics/articles/10.3389/fnrgo.2026.1911259/pdf",
+      "tags": [
+        "general aviation pilots",
+        "construct validity",
+        "criterion validity",
+        "electrodermal activity"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.ecolind.2026.115401",
+      "scholar_pub_id": "XVSSq8oAAAAJ:8k81kl-MbHgC",
+      "openalex_id": "W7213463497",
+      "doi": "10.1016/j.ecolind.2026.115401",
+      "title": "Regional stability, local vulnerability: GeoShapley-based diagnosis and planning translation of water retention in Southwest China",
+      "title_zh": "",
+      "authors": "Yedong Chen, Rongbing Xu, Sihao Gu, and Zixuan Li*",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Ecological Indicators",
+      "venue_zh": "",
+      "venueShort": "Ecol. Indic.",
+      "venueShort_zh": "",
+      "volume": "191",
+      "pages": "115401",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://doi.org/10.1016/j.ecolind.2026.115401",
+      "pdf": "",
+      "tags": [
+        "water retention",
+        "trend decomposition",
+        "local heterogeneity",
+        "regional stability"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1007/978-3-032-29456-2_30",
+      "scholar_pub_id": "XVSSq8oAAAAJ:roLk4NBRz8UC",
+      "openalex_id": "W7165475232",
+      "doi": "10.1007/978-3-032-29456-2_30",
+      "title": "Stress Analysis of Aircraft Maintenance Personnel Under Single-Task and Dual-Task Conditions Using a Wearable Device",
+      "title_zh": "",
+      "authors": "Tong Zhu, Chuang Liu, Chenyang Zhang*, Tong Wang, Wenbing Zhu, Rongbing Xu, and Chaozhe Jiang",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "International Conference on Human-Computer Interaction",
+      "venue_zh": "",
+      "venueShort": "HCI International 2026",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "436–445",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://doi.org/10.1007/978-3-032-29456-2_30",
+      "pdf": "",
+      "tags": [
+        "occupational stress",
+        "aircraft maintenance",
+        "dual-task performance",
+        "divided attention"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex",
+        "crossref"
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.jag.2026.105679",
+      "scholar_pub_id": "XVSSq8oAAAAJ:kNdYIx-mwKoC",
+      "openalex_id": "W7235703283",
+      "doi": "10.1016/j.jag.2026.105679",
+      "title": "A spatially and temporally comparable Remote Sensing Ecological Index via de-gradient national PCA for China’s resource-based cities",
+      "title_zh": "",
+      "authors": "Yedong Chen, Rongbing Xu, Sihao Gu, and Zixuan Li*",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "International Journal of Applied Earth Observation and Geoinformation",
+      "venue_zh": "",
+      "venueShort": "Int. J. Appl. Earth Obs. Geoinf.",
+      "venueShort_zh": "",
+      "volume": "155",
+      "pages": "105679",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.jag.2026.105679",
+      "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226005959/pdf",
+      "tags": [
+        "remote sensing ecological index",
+        "ecological quality",
+        "resource-based cities",
+        "china"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1007/978-3-032-30427-8_27",
+      "scholar_pub_id": "XVSSq8oAAAAJ:Se3iqnhoufwC",
+      "openalex_id": "W7167715420",
+      "doi": "10.1007/978-3-032-30427-8_27",
+      "title": "Cognitive Architecture Modelling for Understanding Pilot Behaviour: Applying QN-ACTR to Flight Training in Takeoff and Landing",
+      "title_zh": "",
+      "authors": "Rongbing Xu*, Shi Cao, Michael Barnett-Cowan, Elizabeth Irving, Ewa Niechwiej-Szwedo, and Suzanne Kearns",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "International Conference on Human-Computer Interaction",
+      "venue_zh": "",
+      "venueShort": "HCI International 2026",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "463–480",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": true,
+      "correspondingAuthor": true,
+      "citations": 0,
+      "url": "https://doi.org/10.1007/978-3-032-30427-8_27",
+      "pdf": "",
+      "tags": [
+        "cognitive architecture",
+        "takeoff and landing",
+        "closed-loop simulation",
+        "x-plane"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex",
+        "crossref"
+      ]
+    },
+    {
+      "id": "doi:10.1109/smc63593.2026.11788107",
+      "scholar_pub_id": "XVSSq8oAAAAJ:KlAtU1dfN6UC",
+      "openalex_id": "W7239778462",
+      "doi": "10.1109/smc63593.2026.11788107",
+      "title": "Nonlinear Granger Causality-Based Feature Selection for Deep Learning in Stress-Related Demand Detection",
+      "title_zh": "",
+      "authors": "Daria Zahorska, Olha Shaposhnyk, Svetlana Yanushkevich, Rongbing Xu, Shi Cao, Ewa Niechwiej-Szwedo, Elizabeth Irving, and Suzanne Kearns",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "IEEE International Conference on Systems, Man, and Cybernetics",
+      "venue_zh": "",
+      "venueShort": "IEEE SMC 2026",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "4186–4191",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://doi.org/10.1109/smc63593.2026.11788107",
+      "pdf": "",
+      "tags": [
+        "nonlinear granger causality",
+        "feature selection",
+        "physiological stress monitoring",
+        "stress detection"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex",
+        "crossref"
+      ]
+    },
+    {
+      "id": "doi:10.1177/00187208261506600",
+      "scholar_pub_id": "XVSSq8oAAAAJ:3fE2CSJIrl8C",
+      "openalex_id": "W7225713622",
+      "doi": "10.1177/00187208261506600",
+      "title": "Not Interchangeable: Pilot Self-Reports and Instructor Competency Ratings as Cognitive-State Labels in Real Flight Operations",
+      "title_zh": "",
+      "authors": "Rongbing Xu*, Shi Cao, Michael Barnett-Cowan, Gulnaz Bulbul, Elizabeth Irving, Ewa Niechwiej-Szwedo, and Suzanne Kearns",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Human Factors",
+      "venue_zh": "",
+      "venueShort": "Human Factors",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": true,
+      "citations": 0,
+      "url": "https://doi.org/10.1177/00187208261506600",
+      "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/00187208261506600",
+      "tags": [
+        "pilot workload",
+        "situational awareness",
+        "task execution",
+        "mental state monitoring"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex",
+        "crossref"
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.cherd.2026.10.033",
+      "scholar_pub_id": "XVSSq8oAAAAJ:MXK_kJrjxJIC",
+      "openalex_id": "W7223038840",
+      "doi": "10.1016/j.cherd.2026.10.033",
+      "title": "Process optimization for enhanced hydrogen yield through integrated polypropylene-pinewood co-gasification and water-gas shift reaction",
+      "title_zh": "",
+      "authors": "Jichuan Fan, Fanglu Li, Zhiqiang Wang, Liang Zou*, Rongbing Xu*, and Dongyan Xu*",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Chemical Engineering Research and Design",
+      "venue_zh": "",
+      "venueShort": "Chem. Eng. Res. Des.",
+      "venueShort_zh": "",
+      "volume": "235",
+      "pages": "626–637",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": true,
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.cherd.2026.10.033",
+      "pdf": "",
+      "tags": [
+        "hydrogen production",
+        "polypropylene",
+        "pine forest",
+        "co-gasification"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.watres.2025.125005",
+      "scholar_pub_id": "XVSSq8oAAAAJ:YsMSGLbcyi4C",
+      "openalex_id": "W4416416838",
+      "doi": "10.1016/j.watres.2025.125005",
+      "title": "Construction of a novel dual S-scheme CdS@Si-α-Fe2O3/ZnO heterojunction for visible-light-driven photo-Fenton degradation of ciprofloxacin",
+      "title_zh": "",
+      "authors": "Xiaoxi Ni, Longfei Xia, Zijian Li, Rongbing Xu, and Dongyan Xu*",
+      "authors_zh": "",
+      "year": 2025,
+      "venue": "Water Research",
+      "venue_zh": "",
+      "venueShort": "Water Res.",
+      "venueShort_zh": "",
+      "volume": "290",
+      "pages": "125005",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 25,
+      "url": "https://doi.org/10.1016/j.watres.2025.125005",
+      "pdf": "",
+      "tags": [
+        "visible light photocatalysis",
+        "photo-fenton degradation",
+        "ciprofloxacin",
+        "antibiotic removal"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.mex.2025.103589",
+      "scholar_pub_id": "XVSSq8oAAAAJ:W7OEmFMy1HYC",
+      "openalex_id": "W4413765433",
+      "doi": "10.1016/j.mex.2025.103589",
       "title": "An in-flight multimodal data collection method for assessing pilot cognitive states and performance in general aviation",
-      "num_citations": 10,
-      "pub_year": "2025"
+      "title_zh": "",
+      "authors": "Rongbing Xu*, Shi Cao, Michael Barnett-Cowan, Gulnaz Bulbul, Elizabeth Irving, Ewa Niechwiej-Szwedo, and Suzanne Kearns",
+      "authors_zh": "",
+      "year": 2025,
+      "venue": "MethodsX",
+      "venue_zh": "",
+      "venueShort": "MethodsX",
+      "venueShort_zh": "",
+      "volume": "15",
+      "pages": "103589",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": true,
+      "citations": 19,
+      "url": "https://doi.org/10.1016/j.mex.2025.103589",
+      "pdf": "",
+      "tags": [
+        "general aviation",
+        "multimodal data",
+        "pilot workload",
+        "pilot stress"
+      ],
+      "language": "en",
+      "sources": [
+        "crossref",
+        "google_scholar",
+        "openalex",
+        "orcid"
+      ]
     },
-    "XVSSq8oAAAAJ:d1gkVwhDpl0C": {
-      "title": "Modeling pilot flight performance in a cognitive architecture: Model demonstration",
-      "num_citations": 10,
-      "pub_year": "2021"
+    {
+      "id": "doi:10.1007/s10484-025-09729-7",
+      "scholar_pub_id": "XVSSq8oAAAAJ:Y0pCki6q_DkC",
+      "openalex_id": "W4412091322",
+      "doi": "10.1007/s10484-025-09729-7",
+      "title": "Measuring Pilot Mental Workload During Flights Without PAPI Lights Using a Wearable Device",
+      "title_zh": "",
+      "authors": "Chuang Liu, Chenyang Zhang*, Wenbing Zhu, Shuaitao Jiao, Yu Zhang, Rongbing Xu, and Yaowei Liang",
+      "authors_zh": "",
+      "year": 2025,
+      "venue": "Applied Psychophysiology and Biofeedback",
+      "venue_zh": "",
+      "venueShort": "Appl. Psychophysiol. Biofeedback",
+      "venueShort_zh": "",
+      "volume": "51(2)",
+      "pages": "235–248",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 8,
+      "url": "https://doi.org/10.1007/s10484-025-09729-7",
+      "pdf": "",
+      "tags": [
+        "pilot mental workload",
+        "heart rate variability",
+        "wearable heart rate monitor",
+        "approach and landing"
+      ],
+      "language": "en",
+      "sources": [
+        "crossref",
+        "google_scholar",
+        "openalex",
+        "orcid"
+      ]
     },
-    "XVSSq8oAAAAJ:Y0pCki6q_DkC": {
-      "title": "Measuring pilot mental workload during flights without PAPI lights using a wearable device",
-      "num_citations": 5,
-      "pub_year": "2026"
-    },
-    "XVSSq8oAAAAJ:zYLM7Y9cAGgC": {
+    {
+      "id": "gs:XVSSq8oAAAAJ:zYLM7Y9cAGgC",
+      "scholar_pub_id": "XVSSq8oAAAAJ:zYLM7Y9cAGgC",
+      "openalex_id": "",
+      "doi": "",
       "title": "A comprehensive data collection and processing protocol for general aviation pilot performance assessment and behaviour research",
-      "num_citations": 4,
-      "pub_year": "2025"
+      "title_zh": "",
+      "authors": "R Xu, S Cao, M Barnett-Cowan, G Bulbul, E Irving, S Kearns, ...",
+      "authors_zh": "",
+      "year": 2025,
+      "venue": "WISA Technical Report (2025-001)",
+      "venue_zh": "",
+      "venueShort": "WISA Technical Report (2025-001)",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "",
+      "status": "other",
+      "type": "report",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 4,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XVSSq8oAAAAJ&citation_for_view=XVSSq8oAAAAJ:zYLM7Y9cAGgC",
+      "pdf": "",
+      "tags": [],
+      "language": "en",
+      "sources": [
+        "google_scholar"
+      ]
     },
-    "XVSSq8oAAAAJ:9yKSN-GCB0IC": {
-      "title": "Modeling Pilot Flight Performance on Pre-flight and take-off tasks with a cognitive architecture",
-      "num_citations": 3,
-      "pub_year": "2022"
+    {
+      "id": "gs:XVSSq8oAAAAJ:Tyk-4Ss8FVUC",
+      "scholar_pub_id": "XVSSq8oAAAAJ:Tyk-4Ss8FVUC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "Bridging cognitive modeling and pilot training: a QN-ACTR model for complex flight tasks",
+      "title_zh": "",
+      "authors": "R Xu, S Cao, E Irving, S Kearns, E Niechwiej-Szwedo",
+      "authors_zh": "",
+      "year": 2025,
+      "venue": "Proceedings of the 23rd International Symposium on Aviation Psychology",
+      "venue_zh": "",
+      "venueShort": "ISAP 2025",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "198",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XVSSq8oAAAAJ&citation_for_view=XVSSq8oAAAAJ:Tyk-4Ss8FVUC",
+      "pdf": "",
+      "tags": [],
+      "language": "en",
+      "sources": [
+        "google_scholar"
+      ]
     },
+    {
+      "id": "doi:10.58940/2329-258x.2026",
+      "scholar_pub_id": "XVSSq8oAAAAJ:WF5omc3nYNoC",
+      "openalex_id": "W4401285343",
+      "doi": "10.58940/2329-258x.2026",
+      "title": "Computational Cognitive Modeling of Pilot Performance in Pre-flight and Take-off Procedures",
+      "title_zh": "",
+      "authors": "Rongbing Xu, Shi Cao, Suzanne K Kearns, Ewa Niechwiej-Szwedo, and Elizabeth Irving",
+      "authors_zh": "",
+      "year": 2024,
+      "venue": "Journal of Aviation/Aerospace Education & Research",
+      "venue_zh": "",
+      "venueShort": "JAAER",
+      "venueShort_zh": "",
+      "volume": "33(4)",
+      "pages": "2",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 19,
+      "url": "https://doi.org/10.58940/2329-258x.2026",
+      "pdf": "https://commons.erau.edu/cgi/viewcontent.cgi?article=2026&context=jaaer",
+      "tags": [
+        "pilot performance",
+        "computational cognitive modeling",
+        "cognitive architecture",
+        "pilot workload"
+      ],
+      "language": "en",
+      "sources": [
+        "crossref",
+        "google_scholar",
+        "openalex",
+        "orcid"
+      ]
+    },
+    {
+      "id": "auto:2022:modelingpilotflightperformanceonprefligh",
+      "scholar_pub_id": "XVSSq8oAAAAJ:9yKSN-GCB0IC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "Modeling Pilot Flight Performance on Pre-flight and Take-off Tasks with A Cognitive Architecture",
+      "title_zh": "",
+      "authors": "Rongbing Xu",
+      "authors_zh": "",
+      "year": 2022,
+      "venue": "University of Waterloo",
+      "venue_zh": "",
+      "venueShort": "University of Waterloo",
+      "venueShort_zh": "",
+      "volume": "",
+      "pages": "",
+      "status": "other",
+      "type": "thesis",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 3,
+      "url": "http://hdl.handle.net/10012/18174",
+      "pdf": "",
+      "tags": [],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "orcid"
+      ]
+    },
+    {
+      "id": "doi:10.1177/1071181321651008",
+      "scholar_pub_id": "XVSSq8oAAAAJ:d1gkVwhDpl0C",
+      "openalex_id": "W3212871530",
+      "doi": "10.1177/1071181321651008",
+      "title": "Modeling Pilot Flight Performance in a Cognitive Architecture: Model Demonstration",
+      "title_zh": "",
+      "authors": "Rongbing Xu and Shi Cao",
+      "authors_zh": "",
+      "year": 2021,
+      "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+      "venue_zh": "",
+      "venueShort": "HFES 2021",
+      "venueShort_zh": "",
+      "volume": "65(1)",
+      "pages": "1254–1258",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 10,
+      "url": "https://doi.org/10.1177/1071181321651008",
+      "pdf": "",
+      "tags": [
+        "cognitive architecture",
+        "taxiing",
+        "take-off",
+        "mental workload"
+      ],
+      "language": "en",
+      "sources": [
+        "crossref",
+        "google_scholar",
+        "openalex",
+        "orcid"
+      ]
+    }
+  ],
+  "publications": {
     "XVSSq8oAAAAJ:LkGwnXOMwfcC": {
-      "title": "Consumer-grade wearable sensors for classifying pilot workload and stress during real flight training: A leave-one-subject-out validation study",
-      "num_citations": 1,
+      "title": "Consumer-Grade Wearable Sensors for Classifying Pilot Workload and Stress During Real Flight Training: A Leave-One-Subject-Out Validation Study",
+      "num_citations": 9,
       "pub_year": "2026"
     },
-    "XVSSq8oAAAAJ:Tyk-4Ss8FVUC": {
-      "title": "Bridging cognitive modeling and pilot training: a QN-ACTR model for complex flight tasks",
-      "num_citations": 1,
-      "pub_year": "2025"
+    "XVSSq8oAAAAJ:ufrVoPGSRksC": {
+      "title": "Granger Causality Analysis of Pilots’ Physiological Data",
+      "num_citations": 4,
+      "pub_year": "2026"
     },
     "XVSSq8oAAAAJ:0EnyYjriUFMC": {
       "title": "Habitat-quality dynamics and reversal-risk diagnostics in Southwest China using a productivity–hydrology enhanced RSEI framework",
+      "num_citations": 3,
+      "pub_year": "2026"
+    },
+    "XVSSq8oAAAAJ:_FxGoFyzp5QC": {
+      "title": "MRSEI Tailored to Mining Disturbance Reveals Unstable Habitat-quality Recovery and Rebound Risk in a Coal-Mining Region (1992-2022)",
+      "num_citations": 2,
+      "pub_year": "2026"
+    },
+    "XVSSq8oAAAAJ:UebtZRa9Y70C": {
+      "title": "Feasibility of Participant-Independent Classification of Pilot Stress and Workload During Real In-Aircraft Tasks Using Consumer-Grade Frontal EEG",
+      "num_citations": 1,
+      "pub_year": "2026"
+    },
+    "XVSSq8oAAAAJ:5nxA0vEk-isC": {
+      "title": "From signal to construct evidence: multimodal consumer-wearable sensing in real general-aviation flight",
+      "num_citations": 1,
+      "pub_year": "2026"
+    },
+    "XVSSq8oAAAAJ:8k81kl-MbHgC": {
+      "title": "Regional stability, local vulnerability: GeoShapley-based diagnosis and planning translation of water retention in Southwest China",
+      "num_citations": 1,
+      "pub_year": "2026"
+    },
+    "XVSSq8oAAAAJ:roLk4NBRz8UC": {
+      "title": "Stress Analysis of Aircraft Maintenance Personnel Under Single-Task and Dual-Task Conditions Using a Wearable Device",
+      "num_citations": 1,
+      "pub_year": "2026"
+    },
+    "XVSSq8oAAAAJ:kNdYIx-mwKoC": {
+      "title": "A spatially and temporally comparable Remote Sensing Ecological Index via de-gradient national PCA for China’s resource-based cities",
       "num_citations": 0,
       "pub_year": "2026"
     },
@@ -67,36 +816,62 @@
       "num_citations": 0,
       "pub_year": "2026"
     },
-    "XVSSq8oAAAAJ:hqOjcs7Dif8C": {
-      "title": "Applying QN-ACTR to Flight Training in Takeoff and Landing",
+    "XVSSq8oAAAAJ:KlAtU1dfN6UC": {
+      "title": "Nonlinear Granger Causality-Based Feature Selection for Deep Learning in Stress-Related Demand Detection",
       "num_citations": 0,
       "pub_year": "2026"
     },
-    "XVSSq8oAAAAJ:UebtZRa9Y70C": {
-      "title": "Feasibility of Participant-Independent Classification of Pilot Stress and Workload During Real In-Aircraft Tasks Using Consumer-Grade Frontal EEG",
+    "XVSSq8oAAAAJ:3fE2CSJIrl8C": {
+      "title": "Not Interchangeable: Pilot Self-Reports and Instructor Competency Ratings as Cognitive-State Labels in Real Flight Operations",
       "num_citations": 0,
       "pub_year": "2026"
     },
-    "XVSSq8oAAAAJ:roLk4NBRz8UC": {
-      "title": "Stress Analysis of Aircraft Maintenance Personnel Under Single-Task and Dual-Task Conditions Using a Wearable Device",
+    "XVSSq8oAAAAJ:MXK_kJrjxJIC": {
+      "title": "Process optimization for enhanced hydrogen yield through integrated polypropylene-pinewood co-gasification and water-gas shift reaction",
       "num_citations": 0,
       "pub_year": "2026"
     },
-    "XVSSq8oAAAAJ:ufrVoPGSRksC": {
-      "title": "Granger Causality Analysis of Pilots’ Physiological Data",
-      "num_citations": 0,
-      "pub_year": "2026"
+    "XVSSq8oAAAAJ:YsMSGLbcyi4C": {
+      "title": "Construction of a novel dual S-scheme CdS@Si-α-Fe2O3/ZnO heterojunction for visible-light-driven photo-Fenton degradation of ciprofloxacin",
+      "num_citations": 25,
+      "pub_year": "2025"
     },
-    "XVSSq8oAAAAJ:_FxGoFyzp5QC": {
-      "title": "MRSEI Tailored to Mining Disturbance Reveals Unstable Habitat-quality Recovery and Rebound Risk in a Coal-Mining Region (1992-2022)",
-      "num_citations": 0,
-      "pub_year": "2026"
+    "XVSSq8oAAAAJ:W7OEmFMy1HYC": {
+      "title": "An in-flight multimodal data collection method for assessing pilot cognitive states and performance in general aviation",
+      "num_citations": 19,
+      "pub_year": "2025"
     },
-    "XVSSq8oAAAAJ:5nxA0vEk-isC": {
-      "title": "From Signal to Construct Evidence: Multimodal Consumer-Wearable Sensing in Real General-Aviation Flight",
-      "num_citations": 0,
-      "pub_year": ""
+    "XVSSq8oAAAAJ:Y0pCki6q_DkC": {
+      "title": "Measuring Pilot Mental Workload During Flights Without PAPI Lights Using a Wearable Device",
+      "num_citations": 8,
+      "pub_year": "2025"
+    },
+    "XVSSq8oAAAAJ:zYLM7Y9cAGgC": {
+      "title": "A comprehensive data collection and processing protocol for general aviation pilot performance assessment and behaviour research",
+      "num_citations": 4,
+      "pub_year": "2025"
+    },
+    "XVSSq8oAAAAJ:Tyk-4Ss8FVUC": {
+      "title": "Bridging cognitive modeling and pilot training: a QN-ACTR model for complex flight tasks",
+      "num_citations": 1,
+      "pub_year": "2025"
+    },
+    "XVSSq8oAAAAJ:WF5omc3nYNoC": {
+      "title": "Computational Cognitive Modeling of Pilot Performance in Pre-flight and Take-off Procedures",
+      "num_citations": 19,
+      "pub_year": "2024"
+    },
+    "XVSSq8oAAAAJ:9yKSN-GCB0IC": {
+      "title": "Modeling Pilot Flight Performance on Pre-flight and Take-off Tasks with A Cognitive Architecture",
+      "num_citations": 3,
+      "pub_year": "2022"
+    },
+    "XVSSq8oAAAAJ:d1gkVwhDpl0C": {
+      "title": "Modeling Pilot Flight Performance in a Cognitive Architecture: Model Demonstration",
+      "num_citations": 10,
+      "pub_year": "2021"
     }
   },
-  "updated": "2026-09-07T13:43:04.172962"
+  "gs_updated": "2026-12-22T08:58:48Z",
+  "updated": "2026-12-22T08:58:50Z"
 }

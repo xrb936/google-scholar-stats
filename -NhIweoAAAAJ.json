@@ -1,48 +1,973 @@
 {
+  "schema_version": 2,
   "scholar_id": "-NhIweoAAAAJ",
+  "orcid": "0009-0008-4860-4379",
   "name": "Yedong Chen",
   "affiliation": "School of Landscape Architecture, Southwest Forestry University",
-  "citedby": 125,
+  "citedby": 149,
   "hindex": 6,
-  "i10index": 5,
+  "i10index": 6,
   "cites_per_year": {
     "2021": 1,
     "2022": 1,
     "2023": 7,
     "2024": 24,
-    "2025": 49,
-    "2026": 43
+    "2025": 46,
+    "2026": 69
   },
+  "metrics_source": "google_scholar",
+  "openalex_metrics": {
+    "citedby": 132,
+    "hindex": 6,
+    "i10index": 5,
+    "works_count": 12,
+    "author_ids": [
+      "A5047642346",
+      "A5135068698",
+      "A5151941493",
+      "A5162464345",
+      "A5166896135"
+    ]
+  },
+  "sources_status": {
+    "openalex": "ok",
+    "orcid": "ok",
+    "google_scholar": "ok"
+  },
+  "papers": [
+    {
+      "id": "doi:10.1080/15481603.2026.2711464",
+      "scholar_pub_id": "-NhIweoAAAAJ:MXK_kJrjxJIC",
+      "openalex_id": "W7172133381",
+      "doi": "10.1080/15481603.2026.2711464",
+      "title": "Habitat-quality dynamics and reversal-risk diagnostics in Southwest China using a productivity–hydrology enhanced RSEI framework",
+      "title_zh": "",
+      "authors": "Yedong Chen, Yuhong Song, Rongbing Xu*, Sihao Gu, and Zixuan Li",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "GIScience & Remote Sensing",
+      "venue_zh": "",
+      "venueShort": "GISci. Remote Sens.",
+      "venueShort_zh": "",
+      "volume": "63(1)",
+      "pages": "2711464",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 3,
+      "url": "https://doi.org/10.1080/15481603.2026.2711464",
+      "pdf": "",
+      "tags": [
+        "habitat quality",
+        "remote sensing ecological index",
+        "mountain ecosystems",
+        "net primary productivity"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1007/s41748-026-01162-y",
+      "scholar_pub_id": "-NhIweoAAAAJ:8k81kl-MbHgC",
+      "openalex_id": "W7159984062",
+      "doi": "10.1007/s41748-026-01162-y",
+      "title": "MRSEI Tailored to Mining Disturbance Reveals Unstable Habitat-quality Recovery and Rebound Risk in a Coal-Mining Region (1992-2022)",
+      "title_zh": "",
+      "authors": "Yedong Chen, Jiang Chang, Rongbing Xu*, and Linjie Wang",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Earth Systems and Environment",
+      "venue_zh": "",
+      "venueShort": "Earth Syst. Environ.",
+      "venueShort_zh": "",
+      "volume": "10(8)",
+      "pages": "10837–10859",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 2,
+      "url": "https://doi.org/10.1007/s41748-026-01162-y",
+      "pdf": "",
+      "tags": [
+        "habitat quality",
+        "ecosystem recovery",
+        "ecological risk",
+        "resource-based regions"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.ecolind.2026.115401",
+      "scholar_pub_id": "-NhIweoAAAAJ:3fE2CSJIrl8C",
+      "openalex_id": "W7213463497",
+      "doi": "10.1016/j.ecolind.2026.115401",
+      "title": "Regional stability, local vulnerability: GeoShapley-based diagnosis and planning translation of water retention in Southwest China",
+      "title_zh": "",
+      "authors": "Yedong Chen, Rongbing Xu, Sihao Gu, and Zixuan Li*",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Ecological Indicators",
+      "venue_zh": "",
+      "venueShort": "Ecol. Indic.",
+      "venueShort_zh": "",
+      "volume": "191",
+      "pages": "115401",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://doi.org/10.1016/j.ecolind.2026.115401",
+      "pdf": "",
+      "tags": [
+        "water retention",
+        "trend decomposition",
+        "local heterogeneity",
+        "regional stability"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:WF5omc3nYNoC",
+      "scholar_pub_id": "-NhIweoAAAAJ:WF5omc3nYNoC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
+      "title_zh": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
+      "authors": "常江, 明莉, 陈业东",
+      "authors_zh": "常江, 明莉, 陈业东",
+      "year": 2026,
+      "venue": "中国煤炭",
+      "venue_zh": "中国煤炭",
+      "venueShort": "中国煤炭",
+      "venueShort_zh": "中国煤炭",
+      "volume": "47(5)",
+      "pages": "83–90",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:WF5omc3nYNoC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.jag.2026.105679",
+      "scholar_pub_id": "",
+      "openalex_id": "W7235703283",
+      "doi": "10.1016/j.jag.2026.105679",
+      "title": "A spatially and temporally comparable Remote Sensing Ecological Index via de-gradient national PCA for China’s resource-based cities",
+      "title_zh": "",
+      "authors": "Yedong Chen, Rongbing Xu, Sihao Gu, and Zixuan Li*",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "International Journal of Applied Earth Observation and Geoinformation",
+      "venue_zh": "",
+      "venueShort": "Int. J. Appl. Earth Obs. Geoinf.",
+      "venueShort_zh": "",
+      "volume": "155",
+      "pages": "105679",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.jag.2026.105679",
+      "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226005959/pdf",
+      "tags": [
+        "remote sensing ecological index",
+        "ecological quality",
+        "resource-based cities",
+        "china"
+      ],
+      "language": "en",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.3390/su182312461",
+      "scholar_pub_id": "",
+      "openalex_id": "W7247643709",
+      "doi": "10.3390/su182312461",
+      "title": "Ecosystem Service Supply–Demand Matching and Human Well-Being in Huainan, a Coal Resource-Based City: Coupling Coordination and Sustainability Implications",
+      "title_zh": "",
+      "authors": "Li Ming, Jiang Chang, Cheng Li*, Hanpeng Wang, Yedong Chen, and Wenqi Zheng*",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "Sustainability",
+      "venue_zh": "",
+      "venueShort": "Sustainability",
+      "venueShort_zh": "",
+      "volume": "18(23)",
+      "pages": "12461",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://doi.org/10.3390/su182312461",
+      "pdf": "https://www.mdpi.com/2071-1050/18/23/12461/pdf",
+      "tags": [
+        "ecosystem services",
+        "supply-demand matching",
+        "human well-being",
+        "coal resource-based cities"
+      ],
+      "language": "en",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1007/s10661-025-13707-1",
+      "scholar_pub_id": "-NhIweoAAAAJ:hqOjcs7Dif8C",
+      "openalex_id": "W4407592195",
+      "doi": "10.1007/s10661-025-13707-1",
+      "title": "Impacts of landscape patterns on habitat quality in coal resource-exhausted cities: Spatial–temporal dynamics and non-stationary scale effects",
+      "title_zh": "",
+      "authors": "Zixuan Li*, Ziqi Xu, Yedong Chen, Sihao Gu, and Cheng Li",
+      "authors_zh": "",
+      "year": 2025,
+      "venue": "Environmental Monitoring and Assessment",
+      "venue_zh": "",
+      "venueShort": "Environ. Monit. Assess.",
+      "venueShort_zh": "",
+      "volume": "197(3)",
+      "pages": "297",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 11,
+      "url": "https://doi.org/10.1007/s10661-025-13707-1",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s10661-025-13707-1.pdf",
+      "tags": [
+        "landscape pattern",
+        "habitat quality",
+        "green transition",
+        "spatiotemporal dynamics"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.1007/s10661-024-12702-2",
+      "scholar_pub_id": "-NhIweoAAAAJ:2osOgNQ5qMEC",
+      "openalex_id": "W4396803151",
+      "doi": "10.1007/s10661-024-12702-2",
+      "title": "Influence of land use change on habitat quality: a case study of coal mining subsidence areas",
+      "title_zh": "",
+      "authors": "Yedong Chen, Jiang Chang*, Zixuan Li, Li Ming, and Cankun Li",
+      "authors_zh": "",
+      "year": 2024,
+      "venue": "Environmental Monitoring and Assessment",
+      "venue_zh": "",
+      "venueShort": "Environ. Monit. Assess.",
+      "venueShort_zh": "",
+      "volume": "196(6)",
+      "pages": "535",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 24,
+      "url": "https://doi.org/10.1007/s10661-024-12702-2",
+      "pdf": "",
+      "tags": [
+        "land use change",
+        "habitat quality",
+        "coal mining subsidence",
+        "resource-based cities"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "doi:10.3390/rs16163040",
+      "scholar_pub_id": "-NhIweoAAAAJ:_FxGoFyzp5QC",
+      "openalex_id": "W4401686671",
+      "doi": "10.3390/rs16163040",
+      "title": "Regional Urban Shrinkage Can Enhance Ecosystem Services—Evidence from China’s Rust Belt",
+      "title_zh": "",
+      "authors": "Ziqi Xu, Jiang Chang*, Ziyi Wang, Zixuan Li, Xiaoyi Liu, Yedong Chen, Zhongyin Wei, and Jingyu Sun",
+      "authors_zh": "",
+      "year": 2024,
+      "venue": "Remote Sensing",
+      "venue_zh": "",
+      "venueShort": "Remote Sens.",
+      "venueShort_zh": "",
+      "volume": "16(16)",
+      "pages": "3040",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 20,
+      "url": "https://doi.org/10.3390/rs16163040",
+      "pdf": "https://www.mdpi.com/2072-4292/16/16/3040/pdf?version=1724060310",
+      "tags": [
+        "shrinking cities",
+        "ecosystem services",
+        "resource-based cities",
+        "rust belt"
+      ],
+      "language": "en",
+      "sources": [
+        "crossref",
+        "google_scholar",
+        "openalex",
+        "orcid"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:0EnyYjriUFMC",
+      "scholar_pub_id": "-NhIweoAAAAJ:0EnyYjriUFMC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "资源型地区小城镇空间形态演变研究——“城—矿”关系视角下的贾汪区实证分析",
+      "title_zh": "资源型地区小城镇空间形态演变研究——“城—矿”关系视角下的贾汪区实证分析",
+      "authors": "李梓萱, 徐子棋, 陈业东, 陈凯怿, 梅忠建",
+      "authors_zh": "李梓萱, 徐子棋, 陈业东, 陈凯怿, 梅忠建",
+      "year": 2024,
+      "venue": "美丽中国，共建共治共享——2024中国城市规划年会论文集（24总体规划）",
+      "venue_zh": "美丽中国，共建共治共享——2024中国城市规划年会论文集（24总体规划）",
+      "venueShort": "美丽中国，共建共治共享——2024中国城市规划年会论文集（24总体规划）",
+      "venueShort_zh": "美丽中国，共建共治共享——2024中国城市规划年会论文集（24总体规划）",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:0EnyYjriUFMC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "doi:10.3390/land12091658",
+      "scholar_pub_id": "-NhIweoAAAAJ:u-x6o8ySG0sC",
+      "openalex_id": "W4386137412",
+      "doi": "10.3390/land12091658",
+      "title": "Coupling Coordination and Spatiotemporal Analysis of Urban Compactness and Land-Use Efficiency in Resource-Based Areas: A Case Study of Shanxi Province, China",
+      "title_zh": "",
+      "authors": "Yedong Chen, Jiang Chang*, Zixuan Li, Li Ming, Cankun Li, and Cheng Li",
+      "authors_zh": "",
+      "year": 2023,
+      "venue": "Land",
+      "venue_zh": "",
+      "venueShort": "Land",
+      "venueShort_zh": "",
+      "volume": "12(9)",
+      "pages": "1658",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 24,
+      "url": "https://doi.org/10.3390/land12091658",
+      "pdf": "https://www.mdpi.com/2073-445X/12/9/1658/pdf?version=1692879800",
+      "tags": [
+        "urban compactness",
+        "urban land use efficiency",
+        "coupling coordination",
+        "resource-based cities"
+      ],
+      "language": "en",
+      "sources": [
+        "crossref",
+        "google_scholar",
+        "openalex",
+        "orcid"
+      ]
+    },
+    {
+      "id": "doi:10.1109/jstars.2023.3342985",
+      "scholar_pub_id": "-NhIweoAAAAJ:9yKSN-GCB0IC",
+      "openalex_id": "W4389722799",
+      "doi": "10.1109/jstars.2023.3342985",
+      "title": "Stability of Regional Ecological Supply–Demand Is Enhanced by Complex Network Modeling: Evidence From the Xuzhou Metropolitan Area, China",
+      "title_zh": "",
+      "authors": "Zixuan Li, Jiang Chang, Ziyi Wang, Yedong Chen, and Cheng Li",
+      "authors_zh": "",
+      "year": 2023,
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "venue_zh": "",
+      "venueShort": "IEEE J-STARS",
+      "venueShort_zh": "",
+      "volume": "17",
+      "pages": "1857–1873",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 19,
+      "url": "https://doi.org/10.1109/jstars.2023.3342985",
+      "pdf": "https://ieeexplore.ieee.org/ielx7/4609443/4609444/10360237.pdf",
+      "tags": [
+        "regional ecological network",
+        "ecosystem services",
+        "complex network theory",
+        "ecological network optimization"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:roLk4NBRz8UC",
+      "scholar_pub_id": "-NhIweoAAAAJ:roLk4NBRz8UC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "资源型地区城市紧凑度与用地结构时空演变及耦合协调研究",
+      "title_zh": "资源型地区城市紧凑度与用地结构时空演变及耦合协调研究",
+      "authors": "陈业东, 徐子棋, 常江, 庄飞",
+      "authors_zh": "陈业东, 徐子棋, 常江, 庄飞",
+      "year": 2023,
+      "venue": "人民城市，规划赋能——2023中国城市规划年会论文集（20总体规划）",
+      "venue_zh": "人民城市，规划赋能——2023中国城市规划年会论文集（20总体规划）",
+      "venueShort": "人民城市，规划赋能——2023中国城市规划年会论文集（20总体规划）",
+      "venueShort_zh": "人民城市，规划赋能——2023中国城市规划年会论文集（20总体规划）",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:roLk4NBRz8UC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "doi:10.3390/ijerph192316100",
+      "scholar_pub_id": "-NhIweoAAAAJ:d1gkVwhDpl0C",
+      "openalex_id": "W4311098490",
+      "doi": "10.3390/ijerph192316100",
+      "title": "Spatial-Temporal Patterns of Ecosystem Services Supply-Demand and Influencing Factors: A Case Study of Resource-Based Cities in the Yellow River Basin, China",
+      "title_zh": "",
+      "authors": "Li Ming, Jiang Chang, Cheng Li*, Yedong Chen, and Cankun Li",
+      "authors_zh": "",
+      "year": 2022,
+      "venue": "International Journal of Environmental Research and Public Health",
+      "venue_zh": "",
+      "venueShort": "Int. J. Environ. Res. Public Health",
+      "venueShort_zh": "",
+      "volume": "19(23)",
+      "pages": "16100",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 39,
+      "url": "https://doi.org/10.3390/ijerph192316100",
+      "pdf": "https://www.mdpi.com/1660-4601/19/23/16100/pdf?version=1670335136",
+      "tags": [
+        "ecosystem services",
+        "supply and demand",
+        "resource-based cities",
+        "yellow river basin"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:u5HHmVD_uO8C",
+      "scholar_pub_id": "-NhIweoAAAAJ:u5HHmVD_uO8C",
+      "openalex_id": "",
+      "doi": "",
+      "title": "The characteristics and dynamic mechanism of regional development and evolution of Pan’an Lake",
+      "title_zh": "潘安湖区域发展演变特征及驱动因素研究",
+      "authors": "C Jiang, C Yedong, LI Zixuan, W Hui, F Shanshan",
+      "authors_zh": "常江, 陈业东, 李梓萱, 王惠, 冯姗姗",
+      "year": 2022,
+      "venue": "Coal Geology & Exploration",
+      "venue_zh": "煤田地质与勘探",
+      "venueShort": "Coal Geol. Explor.",
+      "venueShort_zh": "煤田地质与勘探",
+      "volume": "50(4)",
+      "pages": "5",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:u5HHmVD_uO8C",
+      "pdf": "",
+      "tags": [],
+      "language": "en",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "doi:10.35745/ijesp2021v01.01.0006",
+      "scholar_pub_id": "-NhIweoAAAAJ:LkGwnXOMwfcC",
+      "openalex_id": "W4213078377",
+      "doi": "10.35745/ijesp2021v01.01.0006",
+      "title": "Accessibility of Pocket Parks in Xuzhou Old City based on Space Syntax Theory",
+      "title_zh": "",
+      "authors": "Xueqi Han, Sihao Gu, Zhicheng Zhuang, Li Ming, and Yedong Chen",
+      "authors_zh": "",
+      "year": 2021,
+      "venue": "International Journal of Environmental Sustainability and Protection",
+      "venue_zh": "",
+      "venueShort": "Int. J. Environ. Sustain. Prot.",
+      "venueShort_zh": "",
+      "volume": "1(1)",
+      "pages": "41–50",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 2,
+      "url": "https://doi.org/10.35745/ijesp2021v01.01.0006",
+      "pdf": "",
+      "tags": [
+        "pocket parks",
+        "park accessibility",
+        "space syntax",
+        "urban green space"
+      ],
+      "language": "en",
+      "sources": [
+        "google_scholar",
+        "openalex"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:UebtZRa9Y70C",
+      "scholar_pub_id": "-NhIweoAAAAJ:UebtZRa9Y70C",
+      "openalex_id": "",
+      "doi": "",
+      "title": "《圆明园四十景图》中的田园景观营造探究",
+      "title_zh": "《圆明园四十景图》中的田园景观营造探究",
+      "authors": "王琳, 宋凤, 陈业东",
+      "authors_zh": "王琳, 宋凤, 陈业东",
+      "year": 2020,
+      "venue": "城市建筑",
+      "venue_zh": "城市建筑",
+      "venueShort": "城市建筑",
+      "venueShort_zh": "城市建筑",
+      "volume": "17(5)",
+      "pages": "155–157, 185",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:UebtZRa9Y70C",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:UeHWp8X0CEIC",
+      "scholar_pub_id": "-NhIweoAAAAJ:UeHWp8X0CEIC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "基于景观视觉评价的芙蓉街-百花洲历史文化街区景观风貌特征研究",
+      "title_zh": "基于景观视觉评价的芙蓉街-百花洲历史文化街区景观风貌特征研究",
+      "authors": "陈业东",
+      "authors_zh": "陈业东",
+      "year": 2020,
+      "venue": "硕士学位论文 · 济南: 山东建筑大学",
+      "venue_zh": "硕士学位论文 · 济南: 山东建筑大学",
+      "venueShort": "硕士学位论文 · 济南: 山东建筑大学",
+      "venueShort_zh": "硕士学位论文 · 济南: 山东建筑大学",
+      "volume": "",
+      "pages": "",
+      "status": "other",
+      "type": "thesis",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:UeHWp8X0CEIC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:Se3iqnhoufwC",
+      "scholar_pub_id": "-NhIweoAAAAJ:Se3iqnhoufwC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "《千里江山图》卷中的宋代乡村聚落景观特征探源",
+      "title_zh": "《千里江山图》卷中的宋代乡村聚落景观特征探源",
+      "authors": "王琳, 宋凤, 陈业东",
+      "authors_zh": "王琳, 宋凤, 陈业东",
+      "year": 2020,
+      "venue": "美术学报",
+      "venue_zh": "美术学报",
+      "venueShort": "美术学报",
+      "venueShort_zh": "美术学报",
+      "volume": "27(5)",
+      "pages": "31–37",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:Se3iqnhoufwC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:Tyk-4Ss8FVUC",
+      "scholar_pub_id": "-NhIweoAAAAJ:Tyk-4Ss8FVUC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "明代崇祯济南八景的景观特征及文脉传承研究",
+      "title_zh": "明代崇祯济南八景的景观特征及文脉传承研究",
+      "authors": "宋凤, 王琳, 陈业东",
+      "authors_zh": "宋凤, 王琳, 陈业东",
+      "year": 2020,
+      "venue": "中国名城",
+      "venue_zh": "中国名城",
+      "venueShort": "中国名城",
+      "venueShort_zh": "中国名城",
+      "volume": "",
+      "pages": "71–75",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:Tyk-4Ss8FVUC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:W7OEmFMy1HYC",
+      "scholar_pub_id": "-NhIweoAAAAJ:W7OEmFMy1HYC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "基于 PSPL 调研法的传统社区公共空间微更新策略研究——以济南将军庙历史文化街区为例",
+      "title_zh": "基于 PSPL 调研法的传统社区公共空间微更新策略研究——以济南将军庙历史文化街区为例",
+      "authors": "宋凤, 陈业东",
+      "authors_zh": "宋凤, 陈业东",
+      "year": 2019,
+      "venue": "中国名城",
+      "venue_zh": "中国名城",
+      "venueShort": "中国名城",
+      "venueShort_zh": "中国名城",
+      "volume": "",
+      "pages": "55–60",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:W7OEmFMy1HYC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:Y0pCki6q_DkC",
+      "scholar_pub_id": "-NhIweoAAAAJ:Y0pCki6q_DkC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "园林铺地文化内涵——趵突泉公园铺地艺术",
+      "title_zh": "园林铺地文化内涵——趵突泉公园铺地艺术",
+      "authors": "陈业东, 宋凤",
+      "authors_zh": "陈业东, 宋凤",
+      "year": 2019,
+      "venue": "古建园林技术 1",
+      "venue_zh": "古建园林技术 1",
+      "venueShort": "古建园林技术 1",
+      "venueShort_zh": "古建园林技术 1",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:Y0pCki6q_DkC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:eQOLeE2rZwMC",
+      "scholar_pub_id": "-NhIweoAAAAJ:eQOLeE2rZwMC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "基于低影响开发下校园雨洪管控——以山东建筑大学产学融合区为例",
+      "title_zh": "基于低影响开发下校园雨洪管控——以山东建筑大学产学融合区为例",
+      "authors": "赵玉姣, 解淑方, 陈业东",
+      "authors_zh": "赵玉姣, 解淑方, 陈业东",
+      "year": 2019,
+      "venue": "园林科技",
+      "venue_zh": "园林科技",
+      "venueShort": "园林科技",
+      "venueShort_zh": "园林科技",
+      "volume": "",
+      "pages": "15–24",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:eQOLeE2rZwMC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:zYLM7Y9cAGgC",
+      "scholar_pub_id": "-NhIweoAAAAJ:zYLM7Y9cAGgC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "济南趵突泉公园文字应用研究",
+      "title_zh": "济南趵突泉公园文字应用研究",
+      "authors": "张轶伦, 丁国勋, 陈业东",
+      "authors_zh": "张轶伦, 丁国勋, 陈业东",
+      "year": 2019,
+      "venue": "收藏 11",
+      "venue_zh": "收藏 11",
+      "venueShort": "收藏 11",
+      "venueShort_zh": "收藏 11",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:zYLM7Y9cAGgC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:ufrVoPGSRksC",
+      "scholar_pub_id": "-NhIweoAAAAJ:ufrVoPGSRksC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "镜像小品在景观设计中的应用探究——以玛莎· 施瓦茨迷宫园为例",
+      "title_zh": "镜像小品在景观设计中的应用探究——以玛莎· 施瓦茨迷宫园为例",
+      "authors": "王琳, 陈业东",
+      "authors_zh": "王琳, 陈业东",
+      "year": 2019,
+      "venue": "收藏 15",
+      "venue_zh": "收藏 15",
+      "venueShort": "收藏 15",
+      "venueShort_zh": "收藏 15",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": false,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:ufrVoPGSRksC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:IjCSPb-OGe4C",
+      "scholar_pub_id": "-NhIweoAAAAJ:IjCSPb-OGe4C",
+      "openalex_id": "",
+      "doi": "",
+      "title": "低影响开发中植物应用研究",
+      "title_zh": "低影响开发中植物应用研究",
+      "authors": "陈业东",
+      "authors_zh": "陈业东",
+      "year": 2018,
+      "venue": "2018 年 6 月建筑科技与管理学术交流会论文集",
+      "venue_zh": "2018 年 6 月建筑科技与管理学术交流会论文集",
+      "venueShort": "2018 年 6 月建筑科技与管理学术交流会论文集",
+      "venueShort_zh": "2018 年 6 月建筑科技与管理学术交流会论文集",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:IjCSPb-OGe4C",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    },
+    {
+      "id": "gs:-NhIweoAAAAJ:qjMakFHDy7sC",
+      "scholar_pub_id": "-NhIweoAAAAJ:qjMakFHDy7sC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "文化性历史文化街区景观风貌要素研究——以山东大学西校区历史文化街区核心保护区为例",
+      "title_zh": "文化性历史文化街区景观风貌要素研究——以山东大学西校区历史文化街区核心保护区为例",
+      "authors": "陈业东, 宋凤",
+      "authors_zh": "陈业东, 宋凤",
+      "year": 2018,
+      "venue": "中国风景园林学会 2018 年会论文集",
+      "venue_zh": "中国风景园林学会 2018 年会论文集",
+      "venueShort": "中国风景园林学会 2018 年会论文集",
+      "venueShort_zh": "中国风景园林学会 2018 年会论文集",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "conference",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:qjMakFHDy7sC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar"
+      ]
+    }
+  ],
   "publications": {
-    "-NhIweoAAAAJ:d1gkVwhDpl0C": {
-      "title": "Spatial-temporal patterns of ecosystem services supply-demand and influencing factors: a case study of resource-based cities in the Yellow River Basin, China",
-      "num_citations": 36,
-      "pub_year": "2022"
+    "-NhIweoAAAAJ:MXK_kJrjxJIC": {
+      "title": "Habitat-quality dynamics and reversal-risk diagnostics in Southwest China using a productivity–hydrology enhanced RSEI framework",
+      "num_citations": 3,
+      "pub_year": "2026"
     },
-    "-NhIweoAAAAJ:2osOgNQ5qMEC": {
-      "title": "Influence of land use change on habitat quality: A case study of coal mining subsidence areas",
-      "num_citations": 22,
-      "pub_year": "2024"
+    "-NhIweoAAAAJ:8k81kl-MbHgC": {
+      "title": "MRSEI Tailored to Mining Disturbance Reveals Unstable Habitat-quality Recovery and Rebound Risk in a Coal-Mining Region (1992-2022)",
+      "num_citations": 2,
+      "pub_year": "2026"
     },
-    "-NhIweoAAAAJ:9yKSN-GCB0IC": {
-      "title": "Stability of regional ecological supply–demand is enhanced by complex network modeling: evidence from the xuzhou metropolitan area, China",
-      "num_citations": 18,
-      "pub_year": "2023"
+    "-NhIweoAAAAJ:3fE2CSJIrl8C": {
+      "title": "Regional stability, local vulnerability: GeoShapley-based diagnosis and planning translation of water retention in Southwest China",
+      "num_citations": 1,
+      "pub_year": "2026"
     },
-    "-NhIweoAAAAJ:u-x6o8ySG0sC": {
-      "title": "Coupling coordination and spatiotemporal analysis of urban compactness and land-use efficiency in resource-based areas: a case study of Shanxi Province, China",
-      "num_citations": 18,
-      "pub_year": "2023"
+    "-NhIweoAAAAJ:WF5omc3nYNoC": {
+      "title": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
+      "num_citations": 1,
+      "pub_year": "2026"
     },
-    "-NhIweoAAAAJ:_FxGoFyzp5QC": {
-      "title": "Regional urban shrinkage can enhance ecosystem services—evidence from China’s rust belt",
-      "num_citations": 15,
-      "pub_year": "2024"
+    "doi:10.1016/j.jag.2026.105679": {
+      "title": "A spatially and temporally comparable Remote Sensing Ecological Index via de-gradient national PCA for China’s resource-based cities",
+      "num_citations": 0,
+      "pub_year": "2026"
+    },
+    "doi:10.3390/su182312461": {
+      "title": "Ecosystem Service Supply–Demand Matching and Human Well-Being in Huainan, a Coal Resource-Based City: Coupling Coordination and Sustainability Implications",
+      "num_citations": 0,
+      "pub_year": "2026"
     },
     "-NhIweoAAAAJ:hqOjcs7Dif8C": {
       "title": "Impacts of landscape patterns on habitat quality in coal resource-exhausted cities: Spatial–temporal dynamics and non-stationary scale effects",
-      "num_citations": 9,
+      "num_citations": 11,
       "pub_year": "2025"
+    },
+    "-NhIweoAAAAJ:2osOgNQ5qMEC": {
+      "title": "Influence of land use change on habitat quality: a case study of coal mining subsidence areas",
+      "num_citations": 24,
+      "pub_year": "2024"
+    },
+    "-NhIweoAAAAJ:_FxGoFyzp5QC": {
+      "title": "Regional Urban Shrinkage Can Enhance Ecosystem Services—Evidence from China’s Rust Belt",
+      "num_citations": 20,
+      "pub_year": "2024"
+    },
+    "-NhIweoAAAAJ:0EnyYjriUFMC": {
+      "title": "资源型地区小城镇空间形态演变研究——“城—矿”关系视角下的贾汪区实证分析",
+      "num_citations": 0,
+      "pub_year": "2024"
+    },
+    "-NhIweoAAAAJ:u-x6o8ySG0sC": {
+      "title": "Coupling Coordination and Spatiotemporal Analysis of Urban Compactness and Land-Use Efficiency in Resource-Based Areas: A Case Study of Shanxi Province, China",
+      "num_citations": 24,
+      "pub_year": "2023"
+    },
+    "-NhIweoAAAAJ:9yKSN-GCB0IC": {
+      "title": "Stability of Regional Ecological Supply–Demand Is Enhanced by Complex Network Modeling: Evidence From the Xuzhou Metropolitan Area, China",
+      "num_citations": 19,
+      "pub_year": "2023"
+    },
+    "-NhIweoAAAAJ:roLk4NBRz8UC": {
+      "title": "资源型地区城市紧凑度与用地结构时空演变及耦合协调研究",
+      "num_citations": 0,
+      "pub_year": "2023"
+    },
+    "-NhIweoAAAAJ:d1gkVwhDpl0C": {
+      "title": "Spatial-Temporal Patterns of Ecosystem Services Supply-Demand and Influencing Factors: A Case Study of Resource-Based Cities in the Yellow River Basin, China",
+      "num_citations": 39,
+      "pub_year": "2022"
+    },
+    "-NhIweoAAAAJ:u5HHmVD_uO8C": {
+      "title": "The characteristics and dynamic mechanism of regional development and evolution of Pan’an Lake",
+      "num_citations": 0,
+      "pub_year": "2022"
     },
     "-NhIweoAAAAJ:LkGwnXOMwfcC": {
       "title": "Accessibility of Pocket Parks in Xuzhou Old City based on Space Syntax Theory",
@@ -54,50 +979,10 @@
       "num_citations": 2,
       "pub_year": "2020"
     },
-    "-NhIweoAAAAJ:WF5omc3nYNoC": {
-      "title": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
-      "num_citations": 1,
-      "pub_year": "2026"
-    },
     "-NhIweoAAAAJ:UeHWp8X0CEIC": {
       "title": "基于景观视觉评价的芙蓉街-百花洲历史文化街区景观风貌特征研究",
       "num_citations": 1,
       "pub_year": "2020"
-    },
-    "-NhIweoAAAAJ:W7OEmFMy1HYC": {
-      "title": "基于 PSPL 调研法的传统社区公共空间微更新策略研究——以济南将军庙历史文化街区为例",
-      "num_citations": 1,
-      "pub_year": "2019"
-    },
-    "-NhIweoAAAAJ:MXK_kJrjxJIC": {
-      "title": "Habitat-quality dynamics and reversal-risk diagnostics in Southwest China using a productivity–hydrology enhanced RSEI framework",
-      "num_citations": 0,
-      "pub_year": "2026"
-    },
-    "-NhIweoAAAAJ:8k81kl-MbHgC": {
-      "title": "MRSEI Tailored to Mining Disturbance Reveals Unstable Habitat-quality Recovery and Rebound Risk in a Coal-Mining Region (1992-2022)",
-      "num_citations": 0,
-      "pub_year": "2026"
-    },
-    "-NhIweoAAAAJ:0EnyYjriUFMC": {
-      "title": "资源型地区小城镇空间形态演变研究——“城—矿”关系视角下的贾汪区实证分析",
-      "num_citations": 0,
-      "pub_year": "2024"
-    },
-    "-NhIweoAAAAJ:roLk4NBRz8UC": {
-      "title": "资源型地区城市紧凑度与用地结构时空演变及耦合协调研究",
-      "num_citations": 0,
-      "pub_year": "2023"
-    },
-    "-NhIweoAAAAJ:YsMSGLbcyi4C": {
-      "title": "潘安湖区域发展演变特征及驱动因素研究",
-      "num_citations": 0,
-      "pub_year": "2022"
-    },
-    "-NhIweoAAAAJ:u5HHmVD_uO8C": {
-      "title": "The characteristics and dynamic mechanism of regional development and evolution of Pan’an Lake",
-      "num_citations": 0,
-      "pub_year": "2022"
     },
     "-NhIweoAAAAJ:Se3iqnhoufwC": {
       "title": "《千里江山图》卷中的宋代乡村聚落景观特征探源",
@@ -109,8 +994,13 @@
       "num_citations": 0,
       "pub_year": "2020"
     },
-    "-NhIweoAAAAJ:ufrVoPGSRksC": {
-      "title": "镜像小品在景观设计中的应用探究——以玛莎· 施瓦茨迷宫园为例",
+    "-NhIweoAAAAJ:W7OEmFMy1HYC": {
+      "title": "基于 PSPL 调研法的传统社区公共空间微更新策略研究——以济南将军庙历史文化街区为例",
+      "num_citations": 1,
+      "pub_year": "2019"
+    },
+    "-NhIweoAAAAJ:Y0pCki6q_DkC": {
+      "title": "园林铺地文化内涵——趵突泉公园铺地艺术",
       "num_citations": 0,
       "pub_year": "2019"
     },
@@ -119,13 +1009,13 @@
       "num_citations": 0,
       "pub_year": "2019"
     },
-    "-NhIweoAAAAJ:Y0pCki6q_DkC": {
-      "title": "园林铺地文化内涵——趵突泉公园铺地艺术",
+    "-NhIweoAAAAJ:zYLM7Y9cAGgC": {
+      "title": "济南趵突泉公园文字应用研究",
       "num_citations": 0,
       "pub_year": "2019"
     },
-    "-NhIweoAAAAJ:zYLM7Y9cAGgC": {
-      "title": "济南趵突泉公园文字应用研究",
+    "-NhIweoAAAAJ:ufrVoPGSRksC": {
+      "title": "镜像小品在景观设计中的应用探究——以玛莎· 施瓦茨迷宫园为例",
       "num_citations": 0,
       "pub_year": "2019"
     },
@@ -140,5 +1030,6 @@
       "pub_year": "2018"
     }
   },
-  "updated": "2026-09-07T13:48:08.854831"
+  "gs_updated": "2026-12-22T08:58:56Z",
+  "updated": "2026-12-22T08:59:02Z"
 }
