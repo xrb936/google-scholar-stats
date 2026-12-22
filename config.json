@@ -1,6 +1,86 @@
 {
+  "mailto": "rongbing.xu@uwaterloo.ca",
   "scholars": [
-    { "id": "XVSSq8oAAAAJ", "name": "Rongbing Xu" },
-    { "id": "-NhIweoAAAAJ", "name": "Yedong Chen" }
+    {
+      "id": "XVSSq8oAAAAJ",
+      "name": "Rongbing Xu",
+      "name_zh": "徐熔兵",
+      "orcid": "0000-0001-7845-5265",
+      "openalex_ids": [
+        "A5074394219",
+        "A5135080119",
+        "A5151977489"
+      ],
+      "author_aliases": [
+        "Rongbing Xu",
+        "Xu Rongbing",
+        "R Xu",
+        "R. Xu",
+        "徐熔兵"
+      ],
+      "institution_keywords": [
+        "University of Waterloo",
+        "Waterloo Institute",
+        "Air Canada",
+        "University of New Mexico"
+      ],
+      "exclude_types": [
+        "erratum",
+        "dataset",
+        "paratext",
+        "retraction",
+        "editorial"
+      ],
+      "exclude_dois": [],
+      "exclude_gs_ids": [
+        "XVSSq8oAAAAJ:hqOjcs7Dif8C"
+      ],
+      "exclude_titles": [
+        "Applying QN-ACTR to Flight Training in Takeoff and Landing"
+      ],
+      "title_aliases": {},
+      "manual_papers": []
+    },
+    {
+      "id": "-NhIweoAAAAJ",
+      "name": "Yedong Chen",
+      "name_zh": "陈业东",
+      "orcid": "0009-0008-4860-4379",
+      "openalex_ids": [
+        "A5047642346",
+        "A5135068698",
+        "A5151941493",
+        "A5162464345",
+        "A5166896135"
+      ],
+      "author_aliases": [
+        "Yedong Chen",
+        "Chen Yedong",
+        "Y Chen",
+        "Y. Chen",
+        "C Yedong",
+        "陈业东"
+      ],
+      "institution_keywords": [
+        "Southwest Forestry University",
+        "China University of Mining",
+        "Shandong Jianzhu",
+        "Shandong Agricultural"
+      ],
+      "exclude_types": [
+        "erratum",
+        "dataset",
+        "paratext",
+        "retraction",
+        "editorial"
+      ],
+      "exclude_dois": [],
+      "exclude_gs_ids": [],
+      "exclude_titles": [],
+      "title_aliases": {
+        "潘安湖区域发展演变特征及驱动因素研究": "The characteristics and dynamic mechanism of regional development and evolution of Pan'an Lake"
+      },
+      "manual_papers": []
+    }
   ]
 }

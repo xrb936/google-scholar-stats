@@ -1,4 +1,4 @@
-name: Google Scholar Crawler
+name: Academic Stats & Publications Crawler
 
 on:
   schedule:
@@ -8,31 +8,51 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: academic-stats-crawl
+  cancel-in-progress: false
+
 jobs:
   crawl:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Checkout existing stats branch (for safe cache fallback)
+        uses: actions/checkout@v7
+        with:
+          ref: google-scholar-stats
+          path: results
+        continue-on-error: true
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.12"
+          cache: "pip"
 
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run crawler
+      - name: Run multi-source crawler
         env:
           SOCKS5_PROXY: ${{ secrets.SOCKS5_PROXY }}
+          SCHOLAR_DELAY_SECONDS: "15"
         run: python main.py
 
       - name: Push results to google-scholar-stats branch
         run: |
           cd results
-          git init
+          if [ ! -d .git ]; then
+            git init -b google-scholar-stats
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add .
-          git commit -m "Update Google Scholar stats $(date +'%Y-%m-%d')"
-          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:google-scholar-stats
+          git add *.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update academic stats and publications ($(date -u +'%Y-%m-%d'))"
+          git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:google-scholar-stats
