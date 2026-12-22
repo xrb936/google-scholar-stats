@@ -66,8 +66,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -101,8 +103,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -136,37 +140,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
-      ]
-    },
-    {
-      "id": "gs:-NhIweoAAAAJ:WF5omc3nYNoC",
-      "scholar_pub_id": "-NhIweoAAAAJ:WF5omc3nYNoC",
-      "openalex_id": "",
-      "doi": "",
-      "title": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
-      "title_zh": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
-      "authors": "常江, 明莉, 陈业东",
-      "authors_zh": "常江, 明莉, 陈业东",
-      "year": 2026,
-      "venue": "中国煤炭",
-      "venue_zh": "中国煤炭",
-      "venueShort": "中国煤炭",
-      "venueShort_zh": "中国煤炭",
-      "volume": "47(5)",
-      "pages": "83–90",
-      "status": "published",
-      "type": "journal",
-      "firstAuthor": false,
-      "correspondingAuthor": false,
-      "citations": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:WF5omc3nYNoC",
-      "pdf": "",
-      "tags": [],
-      "language": "zh",
-      "sources": [
-        "google_scholar_cached"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -200,7 +177,9 @@
       ],
       "language": "en",
       "sources": [
-        "openalex"
+        "crossref",
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -234,7 +213,67 @@
       ],
       "language": "en",
       "sources": [
-        "openalex"
+        "crossref",
+        "openalex",
+        "orcid"
+      ]
+    },
+    {
+      "id": "doi:10.13227/j.hjkx.202605207",
+      "scholar_pub_id": "",
+      "openalex_id": "",
+      "doi": "10.13227/j.hjkx.202605207",
+      "title": "基于机器学习与GeoShapley的西南五省水源涵养时空演变、驱动归因与风险诊断",
+      "title_zh": "基于机器学习与GeoShapley的西南五省水源涵养时空演变、驱动归因与风险诊断",
+      "authors": "",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "环境科学",
+      "venue_zh": "环境科学",
+      "venueShort": "环境科学",
+      "venueShort_zh": "环境科学",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://doi.org/10.13227/j.hjkx.202605207",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "orcid"
+      ]
+    },
+    {
+      "id": "auto:2026:资源型地区城市建设用地结构时空演变特征及驱动机制",
+      "scholar_pub_id": "",
+      "openalex_id": "",
+      "doi": "",
+      "title": "资源型地区城市建设用地结构时空演变特征及驱动机制",
+      "title_zh": "资源型地区城市建设用地结构时空演变特征及驱动机制",
+      "authors": "",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "中国矿业",
+      "venue_zh": "中国矿业",
+      "venueShort": "中国矿业",
+      "venueShort_zh": "中国矿业",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "orcid"
       ]
     },
     {
@@ -268,8 +307,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -303,8 +344,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -345,7 +388,7 @@
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:0EnyYjriUFMC",
+      "id": "auto:2024:资源型地区小城镇空间形态演变研究城矿关系视角下的贾汪区实证分析",
       "scholar_pub_id": "-NhIweoAAAAJ:0EnyYjriUFMC",
       "openalex_id": "",
       "doi": "",
@@ -362,7 +405,7 @@
       "pages": "",
       "status": "published",
       "type": "conference",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:0EnyYjriUFMC",
@@ -370,7 +413,8 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
@@ -441,12 +485,14 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:roLk4NBRz8UC",
+      "id": "auto:2023:资源型地区城市紧凑度与用地结构时空演变及耦合协调研究",
       "scholar_pub_id": "-NhIweoAAAAJ:roLk4NBRz8UC",
       "openalex_id": "",
       "doi": "",
@@ -471,7 +517,8 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
@@ -505,8 +552,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -527,7 +576,7 @@
       "pages": "5",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:u5HHmVD_uO8C",
@@ -535,7 +584,8 @@
       "tags": [],
       "language": "en",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
@@ -569,12 +619,44 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:UebtZRa9Y70C",
+      "id": "auto:2021:规划引领下的煤炭资源型城市全域生态修复以山西省古交市为例",
+      "scholar_pub_id": "-NhIweoAAAAJ:WF5omc3nYNoC",
+      "openalex_id": "",
+      "doi": "",
+      "title": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
+      "title_zh": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
+      "authors": "常江, 明莉, 陈业东",
+      "authors_zh": "常江, 明莉, 陈业东",
+      "year": 2021,
+      "venue": "中国煤炭",
+      "venue_zh": "中国煤炭",
+      "venueShort": "中国煤炭",
+      "venueShort_zh": "中国煤炭",
+      "volume": "47(5)",
+      "pages": "83–90",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:WF5omc3nYNoC",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "google_scholar_cached",
+        "orcid"
+      ]
+    },
+    {
+      "id": "auto:2020:圆明园四十景图中的田园景观营造探究",
       "scholar_pub_id": "-NhIweoAAAAJ:UebtZRa9Y70C",
       "openalex_id": "",
       "doi": "",
@@ -591,7 +673,7 @@
       "pages": "155–157, 185",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:UebtZRa9Y70C",
@@ -599,11 +681,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:UeHWp8X0CEIC",
+      "id": "auto:2020:基于景观视觉评价的芙蓉街百花洲历史文化街区景观风貌特征研究",
       "scholar_pub_id": "-NhIweoAAAAJ:UeHWp8X0CEIC",
       "openalex_id": "",
       "doi": "",
@@ -628,11 +711,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:Se3iqnhoufwC",
+      "id": "auto:2020:千里江山图卷中的宋代乡村聚落景观特征探源",
       "scholar_pub_id": "-NhIweoAAAAJ:Se3iqnhoufwC",
       "openalex_id": "",
       "doi": "",
@@ -649,7 +733,7 @@
       "pages": "31–37",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:Se3iqnhoufwC",
@@ -657,11 +741,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:Tyk-4Ss8FVUC",
+      "id": "auto:2020:明代崇祯济南八景的景观特征及文脉传承研究",
       "scholar_pub_id": "-NhIweoAAAAJ:Tyk-4Ss8FVUC",
       "openalex_id": "",
       "doi": "",
@@ -678,7 +763,7 @@
       "pages": "71–75",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:Tyk-4Ss8FVUC",
@@ -686,11 +771,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:W7OEmFMy1HYC",
+      "id": "auto:2019:基于pspl调研法的传统社区公共空间微更新策略研究以济南将军庙历史文化街区为例",
       "scholar_pub_id": "-NhIweoAAAAJ:W7OEmFMy1HYC",
       "openalex_id": "",
       "doi": "",
@@ -707,7 +793,7 @@
       "pages": "55–60",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:W7OEmFMy1HYC",
@@ -715,11 +801,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:Y0pCki6q_DkC",
+      "id": "auto:2019:园林铺地文化内涵趵突泉公园铺地艺术",
       "scholar_pub_id": "-NhIweoAAAAJ:Y0pCki6q_DkC",
       "openalex_id": "",
       "doi": "",
@@ -728,10 +815,10 @@
       "authors": "陈业东, 宋凤",
       "authors_zh": "陈业东, 宋凤",
       "year": 2019,
-      "venue": "古建园林技术 1",
-      "venue_zh": "古建园林技术 1",
-      "venueShort": "古建园林技术 1",
-      "venueShort_zh": "古建园林技术 1",
+      "venue": "古建园林技术",
+      "venue_zh": "古建园林技术",
+      "venueShort": "古建园林技术",
+      "venueShort_zh": "古建园林技术",
       "volume": "",
       "pages": "",
       "status": "published",
@@ -744,11 +831,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:eQOLeE2rZwMC",
+      "id": "auto:2019:基于低影响开发下校园雨洪管控以山东建筑大学产学融合区为例",
       "scholar_pub_id": "-NhIweoAAAAJ:eQOLeE2rZwMC",
       "openalex_id": "",
       "doi": "",
@@ -765,7 +853,7 @@
       "pages": "15–24",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:eQOLeE2rZwMC",
@@ -773,11 +861,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:zYLM7Y9cAGgC",
+      "id": "auto:2019:济南趵突泉公园文字应用研究",
       "scholar_pub_id": "-NhIweoAAAAJ:zYLM7Y9cAGgC",
       "openalex_id": "",
       "doi": "",
@@ -786,15 +875,15 @@
       "authors": "张轶伦, 丁国勋, 陈业东",
       "authors_zh": "张轶伦, 丁国勋, 陈业东",
       "year": 2019,
-      "venue": "收藏 11",
-      "venue_zh": "收藏 11",
-      "venueShort": "收藏 11",
-      "venueShort_zh": "收藏 11",
+      "venue": "美术教育研究",
+      "venue_zh": "美术教育研究",
+      "venueShort": "美术教育研究",
+      "venueShort_zh": "美术教育研究",
       "volume": "",
       "pages": "",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:zYLM7Y9cAGgC",
@@ -802,28 +891,29 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:ufrVoPGSRksC",
+      "id": "auto:2019:镜像小品在景观设计中的应用探究以玛莎施瓦茨迷宫园为例",
       "scholar_pub_id": "-NhIweoAAAAJ:ufrVoPGSRksC",
       "openalex_id": "",
       "doi": "",
-      "title": "镜像小品在景观设计中的应用探究——以玛莎· 施瓦茨迷宫园为例",
-      "title_zh": "镜像小品在景观设计中的应用探究——以玛莎· 施瓦茨迷宫园为例",
+      "title": "镜像小品在景观设计中的应用探究——以玛莎·施瓦茨迷宫园为例",
+      "title_zh": "镜像小品在景观设计中的应用探究——以玛莎·施瓦茨迷宫园为例",
       "authors": "王琳, 陈业东",
       "authors_zh": "王琳, 陈业东",
       "year": 2019,
-      "venue": "收藏 15",
-      "venue_zh": "收藏 15",
-      "venueShort": "收藏 15",
-      "venueShort_zh": "收藏 15",
+      "venue": "美术教育研究",
+      "venue_zh": "美术教育研究",
+      "venueShort": "美术教育研究",
+      "venueShort_zh": "美术教育研究",
       "volume": "",
       "pages": "",
       "status": "published",
       "type": "journal",
-      "firstAuthor": false,
+      "firstAuthor": true,
       "correspondingAuthor": false,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-NhIweoAAAAJ&citation_for_view=-NhIweoAAAAJ:ufrVoPGSRksC",
@@ -831,11 +921,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:IjCSPb-OGe4C",
+      "id": "auto:2018:低影响开发中植物应用研究",
       "scholar_pub_id": "-NhIweoAAAAJ:IjCSPb-OGe4C",
       "openalex_id": "",
       "doi": "",
@@ -860,11 +951,12 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:-NhIweoAAAAJ:qjMakFHDy7sC",
+      "id": "auto:2018:文化性历史文化街区景观风貌要素研究以山东大学西校区历史文化街区核心保护区为例",
       "scholar_pub_id": "-NhIweoAAAAJ:qjMakFHDy7sC",
       "openalex_id": "",
       "doi": "",
@@ -889,7 +981,8 @@
       "tags": [],
       "language": "zh",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     }
   ],
@@ -909,11 +1002,6 @@
       "num_citations": 1,
       "pub_year": "2026"
     },
-    "-NhIweoAAAAJ:WF5omc3nYNoC": {
-      "title": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
-      "num_citations": 1,
-      "pub_year": "2026"
-    },
     "doi:10.1016/j.jag.2026.105679": {
       "title": "A spatially and temporally comparable Remote Sensing Ecological Index via de-gradient national PCA for China’s resource-based cities",
       "num_citations": 0,
@@ -921,6 +1009,16 @@
     },
     "doi:10.3390/su182312461": {
       "title": "Ecosystem Service Supply–Demand Matching and Human Well-Being in Huainan, a Coal Resource-Based City: Coupling Coordination and Sustainability Implications",
+      "num_citations": 0,
+      "pub_year": "2026"
+    },
+    "doi:10.13227/j.hjkx.202605207": {
+      "title": "基于机器学习与GeoShapley的西南五省水源涵养时空演变、驱动归因与风险诊断",
+      "num_citations": 0,
+      "pub_year": "2026"
+    },
+    "auto:2026:资源型地区城市建设用地结构时空演变特征及驱动机制": {
+      "title": "资源型地区城市建设用地结构时空演变特征及驱动机制",
       "num_citations": 0,
       "pub_year": "2026"
     },
@@ -974,6 +1072,11 @@
       "num_citations": 2,
       "pub_year": "2021"
     },
+    "-NhIweoAAAAJ:WF5omc3nYNoC": {
+      "title": "规划引领下的煤炭资源型城市全域生态修复——以山西省古交市为例",
+      "num_citations": 1,
+      "pub_year": "2021"
+    },
     "-NhIweoAAAAJ:UebtZRa9Y70C": {
       "title": "《圆明园四十景图》中的田园景观营造探究",
       "num_citations": 2,
@@ -1015,7 +1118,7 @@
       "pub_year": "2019"
     },
     "-NhIweoAAAAJ:ufrVoPGSRksC": {
-      "title": "镜像小品在景观设计中的应用探究——以玛莎· 施瓦茨迷宫园为例",
+      "title": "镜像小品在景观设计中的应用探究——以玛莎·施瓦茨迷宫园为例",
       "num_citations": 0,
       "pub_year": "2019"
     },
@@ -1031,5 +1134,5 @@
     }
   },
   "gs_updated": "2026-12-22T08:58:56Z",
-  "updated": "2026-12-22T09:06:40Z"
+  "updated": "2026-12-22T15:21:01Z"
 }

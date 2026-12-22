@@ -101,7 +101,8 @@
       "sources": [
         "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -135,8 +136,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -170,8 +173,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -205,8 +210,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -240,8 +247,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -275,8 +284,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -312,7 +323,8 @@
       "sources": [
         "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -346,8 +358,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -383,7 +397,8 @@
       "sources": [
         "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -419,7 +434,8 @@
       "sources": [
         "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -455,7 +471,8 @@
       "sources": [
         "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -489,8 +506,39 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
+      ]
+    },
+    {
+      "id": "doi:10.13227/j.hjkx.202605207",
+      "scholar_pub_id": "",
+      "openalex_id": "",
+      "doi": "10.13227/j.hjkx.202605207",
+      "title": "基于机器学习与GeoShapley的西南五省水源涵养时空演变、驱动归因与风险诊断",
+      "title_zh": "基于机器学习与GeoShapley的西南五省水源涵养时空演变、驱动归因与风险诊断",
+      "authors": "",
+      "authors_zh": "",
+      "year": 2026,
+      "venue": "环境科学",
+      "venue_zh": "环境科学",
+      "venueShort": "环境科学",
+      "venueShort_zh": "环境科学",
+      "volume": "",
+      "pages": "",
+      "status": "published",
+      "type": "journal",
+      "firstAuthor": true,
+      "correspondingAuthor": false,
+      "citations": 0,
+      "url": "https://doi.org/10.13227/j.hjkx.202605207",
+      "pdf": "",
+      "tags": [],
+      "language": "zh",
+      "sources": [
+        "orcid"
       ]
     },
     {
@@ -524,8 +572,10 @@
       ],
       "language": "en",
       "sources": [
+        "crossref",
         "google_scholar_cached",
-        "openalex"
+        "openalex",
+        "orcid"
       ]
     },
     {
@@ -603,7 +653,7 @@
       ]
     },
     {
-      "id": "gs:XVSSq8oAAAAJ:zYLM7Y9cAGgC",
+      "id": "auto:2025:acomprehensivedatacollectionandprocessin",
       "scholar_pub_id": "XVSSq8oAAAAJ:zYLM7Y9cAGgC",
       "openalex_id": "",
       "doi": "",
@@ -628,11 +678,12 @@
       "tags": [],
       "language": "en",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
-      "id": "gs:XVSSq8oAAAAJ:Tyk-4Ss8FVUC",
+      "id": "auto:2025:bridgingcognitivemodelingandpilottrainin",
       "scholar_pub_id": "XVSSq8oAAAAJ:Tyk-4Ss8FVUC",
       "openalex_id": "",
       "doi": "",
@@ -657,7 +708,8 @@
       "tags": [],
       "language": "en",
       "sources": [
-        "google_scholar_cached"
+        "google_scholar_cached",
+        "orcid"
       ]
     },
     {
@@ -831,6 +883,11 @@
       "num_citations": 0,
       "pub_year": "2026"
     },
+    "doi:10.13227/j.hjkx.202605207": {
+      "title": "基于机器学习与GeoShapley的西南五省水源涵养时空演变、驱动归因与风险诊断",
+      "num_citations": 0,
+      "pub_year": "2026"
+    },
     "XVSSq8oAAAAJ:YsMSGLbcyi4C": {
       "title": "Construction of a novel dual S-scheme CdS@Si-α-Fe2O3/ZnO heterojunction for visible-light-driven photo-Fenton degradation of ciprofloxacin",
       "num_citations": 25,
@@ -873,5 +930,5 @@
     }
   },
   "gs_updated": "2026-12-22T08:58:48Z",
-  "updated": "2026-12-22T09:06:22Z"
+  "updated": "2026-12-22T15:20:41Z"
 }
