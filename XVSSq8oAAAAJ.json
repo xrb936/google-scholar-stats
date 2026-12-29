@@ -15,7 +15,7 @@
   },
   "metrics_source": "google_scholar_cached",
   "openalex_metrics": {
-    "citedby": 95,
+    "citedby": 96,
     "hindex": 6,
     "i10index": 3,
     "works_count": 18,
@@ -561,7 +561,7 @@
       "type": "journal",
       "firstAuthor": false,
       "correspondingAuthor": false,
-      "citations": 25,
+      "citations": 26,
       "url": "https://doi.org/10.1016/j.watres.2025.125005",
       "pdf": "",
       "tags": [
@@ -890,7 +890,7 @@
     },
     "XVSSq8oAAAAJ:YsMSGLbcyi4C": {
       "title": "Construction of a novel dual S-scheme CdS@Si-α-Fe2O3/ZnO heterojunction for visible-light-driven photo-Fenton degradation of ciprofloxacin",
-      "num_citations": 25,
+      "num_citations": 26,
       "pub_year": "2025"
     },
     "XVSSq8oAAAAJ:W7OEmFMy1HYC": {
@@ -930,5 +930,5 @@
     }
   },
   "gs_updated": "2026-12-22T08:58:48Z",
-  "updated": "2026-12-28T18:14:44Z"
+  "updated": "2026-12-29T16:01:41Z"
 }
