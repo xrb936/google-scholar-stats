@@ -15,7 +15,7 @@
   },
   "metrics_source": "google_scholar_cached",
   "openalex_metrics": {
-    "citedby": 96,
+    "citedby": 97,
     "hindex": 6,
     "i10index": 3,
     "works_count": 18,
@@ -598,7 +598,7 @@
       "type": "journal",
       "firstAuthor": true,
       "correspondingAuthor": true,
-      "citations": 19,
+      "citations": 20,
       "url": "https://doi.org/10.1016/j.mex.2025.103589",
       "pdf": "",
       "tags": [
@@ -895,7 +895,7 @@
     },
     "XVSSq8oAAAAJ:W7OEmFMy1HYC": {
       "title": "An in-flight multimodal data collection method for assessing pilot cognitive states and performance in general aviation",
-      "num_citations": 19,
+      "num_citations": 20,
       "pub_year": "2025"
     },
     "XVSSq8oAAAAJ:Y0pCki6q_DkC": {
@@ -930,5 +930,5 @@
     }
   },
   "gs_updated": "2026-12-22T08:58:48Z",
-  "updated": "2026-12-29T16:01:41Z"
+  "updated": "2026-12-30T15:38:45Z"
 }
