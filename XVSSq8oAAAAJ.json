@@ -15,7 +15,7 @@
   },
   "metrics_source": "google_scholar_cached",
   "openalex_metrics": {
-    "citedby": 97,
+    "citedby": 98,
     "hindex": 6,
     "i10index": 3,
     "works_count": 18,
@@ -930,5 +930,5 @@
     }
   },
   "gs_updated": "2026-12-22T08:58:48Z",
-  "updated": "2026-12-31T15:49:21Z"
+  "updated": "2027-01-01T16:09:35Z"
 }
